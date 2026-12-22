@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#7c3aed"><link rel="icon" href="icon-192.png"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
@@ -106,7 +105,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke
 .row .views .n{font-family:"Baloo 2",sans-serif;font-size:28px;line-height:1}
 .row .views .k{font-size:12px;font-weight:900;color:var(--muted);text-transform:uppercase}
 
-/* pessoas */
+/* pessoas e novidades */
 .people{display:grid;gap:14px}
 .group{background:var(--card);border-radius:24px;padding:18px;box-shadow:var(--shadow)}
 .group h3{font-size:20px;margin-bottom:12px}
@@ -115,21 +114,25 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke
 .avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;flex:none;
   font-family:"Baloo 2",sans-serif;font-size:18px}
 .person b{flex:1;font-size:16.5px}
+.person b small{display:block;color:var(--muted);font-weight:700;font-size:14px}
 .tag{font-weight:900;font-size:12.5px;border-radius:999px;padding:6px 11px;background:var(--soft-teal);color:var(--teal);white-space:nowrap}
 @media (prefers-color-scheme:dark){.tag{color:#4fe3d2}}
 .note{margin-top:14px;background:var(--soft-blue);border-radius:18px;padding:14px 16px;font-weight:800;font-size:15.5px}
+.note a{font-weight:900}
 
-/* kits */
+/* produtos */
 .kits{display:grid;gap:14px}
 .kit{border-radius:24px;padding:18px;color:#fff;box-shadow:var(--shadow)}
 .kit h3{font-size:23px}
+.kit .desc{margin:4px 0 0;font-weight:800;opacity:.95}
 .kit .price{font-family:"Baloo 2",sans-serif;font-size:38px;line-height:1.1;margin:6px 0 12px}
 .kit a{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#1b1f4b;text-decoration:none;
   font-weight:900;border-radius:999px;padding:12px 20px;min-height:48px;font-size:16px}
 .kit a:active{transform:scale(.97)}
+.k0{background:linear-gradient(135deg,#5b3df0,#c2187a)}
 .k1{background:linear-gradient(135deg,#ff4f8b,#ff8a1e)}
 .k2{background:linear-gradient(135deg,#00a99a,#1e7bff)}
-.k3{background:linear-gradient(135deg,#5b3df0,#8a2be2)}
+.k3{background:linear-gradient(135deg,#7c3aed,#1e7bff)}
 
 /* ações */
 .actions{display:grid;gap:12px}
@@ -147,7 +150,7 @@ footer{text-align:center;color:var(--muted);font-weight:800;margin:28px 0 6px;fo
   .wrap{padding:26px 20px 10px}
   .summary{grid-template-columns:repeat(4,1fr)}
   .ads,.people{grid-template-columns:1fr 1fr}
-  .kits{grid-template-columns:repeat(3,1fr)}
+  .kits{grid-template-columns:repeat(2,1fr)}
   .actions{grid-template-columns:1fr 1fr}
   .metrics{grid-template-columns:repeat(3,1fr)}
 }
@@ -159,22 +162,23 @@ footer{text-align:center;color:var(--muted);font-weight:800;margin:28px 0 6px;fo
 
   <header class="hero">
     <h1>Criar e Aprender</h1>
-    <p>Movimentações da página e dos anúncios</p>
-    <span class="updated"><span class="dot"></span>Última atualização: 21/12/2026 às 17:40</span>
+    <p>Movimentações da página, do Instagram e dos anúncios</p>
+    <span class="updated"><span class="dot"></span>Números de 22/12 às 07:38 — peça ao Lupy pra atualizar</span>
   </header>
 
   <nav class="nav" aria-label="Seções do painel">
     <a href="#anuncios">Anúncios</a>
     <a href="#posts">Posts e Reels</a>
+    <a href="#instagram">Instagram e hoje</a>
     <a href="#pessoas">Quem curtiu</a>
-    <a href="#kits">Kits à venda</a>
+    <a href="#kits">Produtos à venda</a>
     <a href="#acoes">Ações</a>
   </nav>
 
   <div class="summary">
-    <div class="stat"><div class="label">Seguidores</div><div class="big">2</div><div class="sub">na página</div></div>
-    <div class="stat"><div class="label">Gasto em anúncios</div><div class="big">R$ 26,84</div><div class="sub">nos 2 anúncios</div></div>
-    <div class="stat"><div class="label">Cliques</div><div class="big">95</div><div class="sub">para as páginas de venda</div></div>
+    <div class="stat"><div class="label">Seguidores</div><div class="big">2</div><div class="sub">na página do Facebook</div></div>
+    <div class="stat"><div class="label">Gasto em anúncios</div><div class="big">R$ 39,17</div><div class="sub">nos 2 anúncios</div></div>
+    <div class="stat"><div class="label">Cliques</div><div class="big">142</div><div class="sub">para as páginas de venda</div></div>
     <div class="stat"><div class="label">Vendas</div><div class="big">0</div><div class="sub">ainda nenhuma</div></div>
   </div>
 
@@ -186,48 +190,58 @@ footer{text-align:center;color:var(--muted);font-weight:800;margin:28px 0 6px;fo
 
     <div class="ads">
       <article class="ad">
-        <div class="ad-top"><h3>Kit Sacolinhas Decoradas</h3><span class="chip live">Rodando · fecha 22/12</span></div>
-        <div class="spend"><span class="big">R$ 17,88</span><span>já consumiu</span></div>
-        <div class="bar" role="img" aria-label="17 reais e 88 centavos gastos de um teto de 30 reais"><i style="width:60%;background:linear-gradient(90deg,var(--pink),var(--orange))"></i></div>
-        <div class="bar-note">Teto de R$ 30,00 · faltam R$ 12,12</div>
+        <div class="ad-top"><h3>Kit Sacolinhas Decoradas</h3><span class="chip live">Rodando · fecha hoje, 22/12</span></div>
+        <div class="spend"><span class="big">R$ 24,02</span><span>já consumiu</span></div>
+        <div class="bar" role="img" aria-label="24 reais e 2 centavos gastos de um teto de 30 reais"><i style="width:80%;background:linear-gradient(90deg,var(--pink),var(--orange))"></i></div>
+        <div class="bar-note">Teto de R$ 30,00 · faltam R$ 5,98 · 12 reações · 0 comentários</div>
         <div class="metrics">
-          <div class="metric m-violet"><div class="v">2.401</div><div class="k">Pessoas alcançadas</div></div>
-          <div class="metric m-blue"><div class="v">3.046</div><div class="k">Impressões</div></div>
-          <div class="metric m-teal"><div class="v">58</div><div class="k">Cliques</div></div>
-          <div class="metric m-orange"><div class="v">R$ 0,31</div><div class="k">Custo por clique</div></div>
+          <div class="metric m-violet"><div class="v">3.212</div><div class="k">Pessoas alcançadas</div></div>
+          <div class="metric m-blue"><div class="v">4.105</div><div class="k">Impressões</div></div>
+          <div class="metric m-teal"><div class="v">83</div><div class="k">Cliques</div></div>
+          <div class="metric m-orange"><div class="v">R$ 0,29</div><div class="k">Custo por clique</div></div>
           <div class="metric m-pink"><div class="v">0</div><div class="k">Vendas</div></div>
           <div class="metric m-violet"><div class="v">R$ 9,90</div><div class="k">Preço do kit</div></div>
         </div>
       </article>
 
       <article class="ad">
-        <div class="ad-top"><h3>Kit de Alfabetização</h3><span class="chip live">Rodando · fecha 23/12</span></div>
-        <div class="spend"><span class="big">R$ 8,96</span><span>já consumiu</span></div>
-        <div class="bar" role="img" aria-label="8 reais e 96 centavos gastos de um teto de 30 reais"><i style="width:30%;background:linear-gradient(90deg,var(--violet),var(--blue))"></i></div>
-        <div class="bar-note">Teto de R$ 30,00 · faltam R$ 21,04</div>
+        <div class="ad-top"><h3>Kit de Alfabetização</h3><span class="chip live">Rodando · fecha 23/12 à tarde</span></div>
+        <div class="spend"><span class="big">R$ 15,15</span><span>já consumiu</span></div>
+        <div class="bar" role="img" aria-label="15 reais e 15 centavos gastos de um teto de 30 reais"><i style="width:51%;background:linear-gradient(90deg,var(--violet),var(--blue))"></i></div>
+        <div class="bar-note">Teto de R$ 30,00 · faltam R$ 14,85 · 1 reação · 0 comentários</div>
         <div class="metrics">
-          <div class="metric m-violet"><div class="v">1.791</div><div class="k">Pessoas alcançadas</div></div>
-          <div class="metric m-blue"><div class="v">1.931</div><div class="k">Impressões</div></div>
-          <div class="metric m-teal"><div class="v">37</div><div class="k">Cliques</div></div>
-          <div class="metric m-orange"><div class="v">R$ 0,24</div><div class="k">Custo por clique</div></div>
+          <div class="metric m-violet"><div class="v">3.133</div><div class="k">Pessoas alcançadas</div></div>
+          <div class="metric m-blue"><div class="v">3.489</div><div class="k">Impressões</div></div>
+          <div class="metric m-teal"><div class="v">59</div><div class="k">Cliques</div></div>
+          <div class="metric m-orange"><div class="v">R$ 0,26</div><div class="k">Custo por clique</div></div>
           <div class="metric m-pink"><div class="v">0</div><div class="k">Vendas</div></div>
           <div class="metric m-violet"><div class="v">R$ 19,90</div><div class="k">Preço do kit</div></div>
         </div>
       </article>
     </div>
 
-    <p class="reading"><strong>Leitura rápida:</strong> o clique está barato nos dois anúncios (R$ 0,31 e R$ 0,24), mas ainda não saiu nenhuma venda. O gargalo é fechar a compra na página de vendas, não trazer gente.</p>
+    <p class="reading"><strong>Leitura rápida:</strong> o clique segue barato nos dois anúncios (R$ 0,29 e R$ 0,26) e já são 142 cliques no total, mas ainda não saiu nenhuma venda. O gargalo é fechar a compra na página de vendas, não trazer gente.</p>
   </section>
 
   <section id="posts">
     <div class="sec-head">
       <span class="ico" style="background:var(--blue)"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="3"/></svg></span>
-      <div><h2>Posts e Reels</h2><p>Visualizações de cada publicação</p></div>
+      <div><h2>Posts e Reels</h2><p>Publicações mais recentes e visualizações</p></div>
     </div>
     <div class="list">
       <div class="row">
+        <span class="badge" style="background:var(--pink)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5-9 9"/></svg></span>
+        <div class="txt"><b>Carrossel da Coleção Leitura e Matemática</b><span>Instagram e Facebook</span></div>
+        <div class="views"><div class="n">22/12</div><div class="k">madrugada</div></div>
+      </div>
+      <div class="row">
+        <span class="badge" style="background:var(--orange)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5-9 9"/></svg></span>
+        <div class="txt"><b>3 posts de conteúdo no Instagram</b><span>@criareaprender.oficial</span></div>
+        <div class="views"><div class="n">21/12</div><div class="k">à noite</div></div>
+      </div>
+      <div class="row">
         <span class="badge" style="background:var(--violet)"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-        <div class="txt"><b>Reel de alfabetização</b><span>o mais visto até agora</span></div>
+        <div class="txt"><b>Reel de alfabetização</b><span>o mais visto até a última conferência</span></div>
         <div class="views"><div class="n">52</div><div class="k">visualizações</div></div>
       </div>
       <div class="row">
@@ -237,18 +251,44 @@ footer{text-align:center;color:var(--muted);font-weight:800;margin:28px 0 6px;fo
       </div>
       <div class="row">
         <span class="badge" style="background:var(--teal)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5-9 9"/></svg></span>
-        <div class="txt"><b>Foto de hoje às 08h</b><span>21/12 · sem comentários</span></div>
+        <div class="txt"><b>Foto das 08h</b><span>21/12 · sem comentários</span></div>
         <div class="views"><div class="n">3</div><div class="k">visualizações</div></div>
       </div>
       <div class="row">
         <span class="badge" style="background:var(--orange)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5-9 9"/></svg></span>
-        <div class="txt"><b>Foto de hoje às 10h · EU QUERO</b><span>21/12 · sem comentários</span></div>
+        <div class="txt"><b>Foto das 10h · EU QUERO</b><span>21/12 · sem comentários</span></div>
         <div class="views"><div class="n">3</div><div class="k">visualizações</div></div>
       </div>
       <div class="row">
         <span class="badge" style="background:var(--blue)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5-9 9"/></svg></span>
-        <div class="txt"><b>Fotos de ontem</b><span>20/12 · cada foto</span></div>
+        <div class="txt"><b>Fotos de 20/12</b><span>cada foto</span></div>
         <div class="views"><div class="n">5–8</div><div class="k">visualizações</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="instagram">
+    <div class="sec-head">
+      <span class="ico" style="background:var(--pink)"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg></span>
+      <div><h2>Instagram e programação de hoje</h2><p>@criareaprender.oficial no ar</p></div>
+    </div>
+
+    <div class="people">
+      <div class="group">
+        <h3>Instagram</h3>
+        <div class="person"><span class="avatar" style="background:var(--pink)">6</span><b>Seguidores<small>na última conferência, 21/12 à noite</small></b></div>
+        <div class="person"><span class="avatar" style="background:var(--violet)">3</span><b>Posts de conteúdo<small>publicados em 21/12 à noite</small></b></div>
+        <div class="person"><span class="avatar" style="background:var(--orange)"><svg viewBox="0 0 24 24" style="width:20px;height:20px"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5-9 9"/></svg></span><b>Carrossel da coleção<small>22/12 de madrugada, também no Facebook</small></b></div>
+        <div class="person"><span class="avatar" style="background:var(--teal)"><svg viewBox="0 0 24 24" style="width:20px;height:20px"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M18 5v6M15 8h6"/></svg></span><b>Seguindo contas do nicho<small>cerca de 10 por dia</small></b></div>
+      </div>
+
+      <div class="group">
+        <h3>Programação de hoje · terça, 22/12</h3>
+        <div class="person"><span class="avatar" style="background:var(--violet)"><svg viewBox="0 0 24 24" style="width:20px;height:20px"><path d="M8 5v14l11-7z"/></svg></span><b>Reel de alfabetização</b><span class="tag">10h</span></div>
+        <div class="person"><span class="avatar" style="background:var(--teal)"><svg viewBox="0 0 24 24" style="width:20px;height:20px"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5-9 9"/></svg></span><b>Post de conteúdo</b><span class="tag">15h</span></div>
+        <div class="person"><span class="avatar" style="background:var(--pink)"><svg viewBox="0 0 24 24" style="width:20px;height:20px"><path d="M8 5v14l11-7z"/></svg></span><b>Reel das sacolinhas</b><span class="tag">17h</span></div>
+        <div class="person"><span class="avatar" style="background:var(--orange)"><svg viewBox="0 0 24 24" style="width:20px;height:20px"><path d="M8 5v14l11-7z"/></svg></span><b>Reel das ponteiras</b><span class="tag">19h</span></div>
+        <div class="person"><span class="avatar" style="background:var(--blue)"><svg viewBox="0 0 24 24" style="width:20px;height:20px"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-5-5-9 9"/></svg></span><b>Post de conteúdo</b><span class="tag">20h</span></div>
       </div>
     </div>
   </section>
@@ -256,7 +296,7 @@ footer{text-align:center;color:var(--muted);font-weight:800;margin:28px 0 6px;fo
   <section id="pessoas">
     <div class="sec-head">
       <span class="ico" style="background:var(--pink)"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12C19 16.4 12 21 12 21z"/></svg></span>
-      <div><h2>Quem curtiu e comentou</h2><p>Nome de quem interagiu, e se já foi convidada a seguir</p></div>
+      <div><h2>Quem curtiu e comentou</h2><p>Nomes da última conferência, em 21/12</p></div>
     </div>
 
     <div class="people">
@@ -284,16 +324,19 @@ footer{text-align:center;color:var(--muted);font-weight:800;margin:28px 0 6px;fo
   <section id="kits">
     <div class="sec-head">
       <span class="ico" style="background:var(--teal)"><svg viewBox="0 0 24 24"><path d="M4 7h16l-1.5 12h-13z"/><path d="M8 10V6a4 4 0 0 1 8 0v4"/></svg></span>
-      <div><h2>Kits à venda</h2><p>Toque para abrir a página de vendas</p></div>
+      <div><h2>Produtos à venda</h2><p>4 produtos · toque para abrir a página de vendas</p></div>
     </div>
     <div class="kits">
-      <article class="kit k1"><h3>Sacolinhas Decoradas</h3><div class="price">R$ 9,90</div>
-        <a href="https://portaloficial.pro/sacolinhas-decoradas/" target="_blank" rel="noopener">Abrir página de vendas</a></article>
-      <article class="kit k2"><h3>Ponteiras de Lápis</h3><div class="price">R$ 14,90</div>
-        <a href="https://portaloficial.pro/ponteiras-de-lapis/" target="_blank" rel="noopener">Abrir página de vendas</a></article>
+      <article class="kit k0"><h3>Coleção Leitura e Matemática</h3><p class="desc">5 e-books · 200 páginas · o mais completo</p><div class="price">R$ 29,90</div>
+        <a href="https://portaloficial.pro/colecao-leitura/" target="_blank" rel="noopener">Abrir página de vendas</a></article>
       <article class="kit k3"><h3>Kit de Alfabetização</h3><div class="price">R$ 19,90</div>
         <a href="https://portaloficial.pro/kit-alfabetizacao/" target="_blank" rel="noopener">Abrir página de vendas</a></article>
+      <article class="kit k2"><h3>Ponteiras de Lápis</h3><div class="price">R$ 14,90</div>
+        <a href="https://portaloficial.pro/ponteiras-de-lapis/" target="_blank" rel="noopener">Abrir página de vendas</a></article>
+      <article class="kit k1"><h3>Sacolinhas Decoradas</h3><div class="price">R$ 9,90</div>
+        <a href="https://portaloficial.pro/sacolinhas-decoradas/" target="_blank" rel="noopener">Abrir página de vendas</a></article>
     </div>
+    <p class="note">O <a href="https://portaloficial.pro/materiais/" target="_blank" rel="noopener">painel de materiais</a> já foi atualizado, com a coleção em primeiro.</p>
   </section>
 
   <section id="acoes">
@@ -314,7 +357,7 @@ footer{text-align:center;color:var(--muted);font-weight:800;margin:28px 0 6px;fo
     <p class="install"><b>Para instalar no celular:</b> abra este painel no Chrome do telefone, toque nos três pontinhos e escolha <b>“Instalar aplicativo”</b> ou <b>“Adicionar à tela inicial”</b>. Ele ganha ícone próprio e abre em tela cheia.</p>
   </section>
 
-  <footer>Criar e Aprender · última leitura em 21/12/2026 às 17:40</footer>
+  <footer>Criar e Aprender · números de 22/12/2026 às 07:38 — peça ao Lupy pra atualizar</footer>
 </main>
 
 <script>
